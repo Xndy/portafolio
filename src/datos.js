@@ -39,31 +39,19 @@ export const herramientas = [
 ]
 export const arquitectura = ['Microservicios', 'APIs REST', 'Patrones de diseño', 'BPM', 'Web Services']
 
-// Resumen de actividades para la web; el detalle por puesto (experiencia.tareas) solo sale en el CV.
-export const actividades = [
-  ['Liderazgo de equipos', 'Asigno y superviso tareas y capacito a nuevos integrantes.'],
-  ['Arquitectura de software', 'Diseño la arquitectura de sistemas empresariales y defino estándares y buenas prácticas de desarrollo.'],
-  ['Aplicaciones móviles', 'Desarrollo aplicaciones como Soluwallet y Turismo 180, y publico apps hechas con Flutter en Play Store y App Store.'],
-  ['Sistemas web y empresariales', 'Desarrollo plataformas con React y PrimeFaces, y aplicaciones empresariales con Java y Spring.'],
-  ['Integraciones', 'Conecto soluciones ERP mediante Web Services y flujos BPM.'],
-  ['Servidores y despliegue', 'Configuro servidores y administro ambientes de desarrollo y producción con Docker, Jenkins, Nginx y Linux.'],
-  ['Bases de datos', 'Participo en el modelado de bases de datos PostgreSQL y la optimización de consultas.'],
-  ['Mantenimiento y soporte', 'He dado mantenimiento a sistemas internos y soporte técnico a usuarios.'],
-]
-
-// Solo para el CV en PDF
+// Sale en la web y en el CV. inicio y fin en [año, mes]; fin: null = actualidad
 export const experiencia = [
-  { cargo: 'Desarrollador Senior', fechas: 'Enero 2026 – Actualidad',
+  { cargo: 'Desarrollador Senior', fechas: 'Enero 2026 – Actualidad', inicio: [2026, 1], fin: null,
     tareas: ['Desarrollo aplicaciones móviles como Soluwallet y Turismo 180.', 'Configuro servidores para el despliegue de las aplicaciones.'] },
-  { cargo: 'Desarrollador de Software', fechas: 'Junio 2018 – Actualidad',
+  { cargo: 'Desarrollador de Software', fechas: 'Junio 2018 – Actualidad', inicio: [2018, 6], fin: null,
     tareas: ['Lidero el equipo de desarrollo, asignando y supervisando tareas y capacitando a nuevos integrantes.',
       'Diseño la arquitectura de sistemas empresariales y defino estándares y buenas prácticas de desarrollo.',
       'Desarrollo aplicaciones móviles con Flutter (Play Store y App Store) y plataformas web con React y PrimeFaces.',
       'Implemento integraciones vía Web Services y flujos BPM para soluciones ERP.',
       'Administro ambientes de desarrollo y producción con Docker, Jenkins, Nginx y Linux.'] },
-  { cargo: 'Desarrollador de Software', fechas: 'Abril 2017 – Mayo 2018',
+  { cargo: 'Desarrollador de Software', fechas: 'Abril 2017 – Mayo 2018', inicio: [2017, 4], fin: [2018, 5],
     tareas: ['Desarrollé y mantuve aplicaciones empresariales con Java y Spring Framework.', 'Participé en el modelado de bases de datos PostgreSQL y la optimización de consultas.'] },
-  { cargo: 'Asistente y Desarrollador de Sistemas', fechas: 'Septiembre 2016 – Enero 2017',
+  { cargo: 'Asistente y Desarrollador de Sistemas', fechas: 'Septiembre 2016 – Enero 2017', inicio: [2016, 9], fin: [2017, 1],
     tareas: ['Apoyé el desarrollo y mantenimiento de sistemas internos y el soporte técnico a usuarios.'] },
 ]
 
