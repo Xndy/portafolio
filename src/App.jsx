@@ -44,7 +44,6 @@ function Barra() {
 }
 
 export default function App() {
-  const cinta = arquitectura.map((t) => <span key={t}>{t}<i /></span>)
   return (
     <>
       <Barra />
@@ -77,7 +76,7 @@ export default function App() {
 
         <section id="competencias" className="seccion">
           <div className="ancho"><h2><span>Mis</span> competencias</h2></div>
-          <div className="cinta"><div>{cinta}</div><div aria-hidden="true">{cinta}</div></div>
+          <ul className="etiquetas ancho" aria-label="Arquitectura">{arquitectura.map((t) => <li key={t}>{t}</li>)}</ul>
           <ul className="fichas ancho">
             {herramientas.map(([n, c, id]) => <li key={n}><Logo id={id} nombre={n} /><p><b>{n}</b><span>{c}</span></p></li>)}
           </ul>
