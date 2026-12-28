@@ -62,7 +62,7 @@ nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
 
 .etiquetas { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
 .etiquetas li { padding: 6px 14px; border: 1px solid var(--linea); border-radius: 999px; font-size: 14px; font-weight: 600; }
-.fichas { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 16px; }
+.fichas { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
 .fichas li { padding: 28px 12px 12px; border-radius: 12px; background: var(--tarjeta); }
 .fichas svg, .iniciales { display: grid; place-items: center; width: 60px; height: 60px; margin: 0 auto 24px; padding: 11px; border-radius: 14px; background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, .12); }
 .iniciales { background: linear-gradient(135deg, #f0c98f, #b48cbe); color: #0c0c0c; font-weight: 800; font-size: 20px; }

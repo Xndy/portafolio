@@ -36,7 +36,7 @@ export const herramientas = [
   ['Oracle DB', 'Datos', 'oracle'], ['Redis', 'Datos', 'redis'],
   ['Docker', 'DevOps', 'docker'], ['Jenkins', 'DevOps', 'jenkins'], ['Nginx', 'DevOps', 'nginx'],
   ['Apache', 'DevOps', 'apache'], ['Linux', 'DevOps', 'linux'], ['Rocky Linux', 'DevOps', 'rocky'], ['Git', 'DevOps', 'git'],
-  ['Metabase', 'BI', 'metabase'], ['Power BI', 'BI', ''], ['JasperReports', 'Reportes', ''],
+  ['Pentaho PDI', 'ETL', ''], ['Metabase', 'BI', 'metabase'], ['Power BI', 'BI', ''], ['JasperReports', 'Reportes', ''],
 ]
 export const arquitectura = ['Microservicios', 'APIs REST', 'Patrones de diseño', 'BPM', 'Web Services']
 
