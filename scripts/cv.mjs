@@ -21,7 +21,7 @@ h1{font-size:23pt;margin:0;line-height:1.1}h2{font-size:12pt;margin:13pt 0 5pt;p
 h3{font-size:10.5pt;margin:7pt 0 0}p{margin:2pt 0}ul{margin:2pt 0;padding-left:14pt}a{color:inherit}.g{color:#555}h3,li{break-inside:avoid}</style>
 <h1>${p.nombre}</h1><p><b>${p.cargo}</b></p><p class="g">${p.telefono} | ${p.correo} | ${p.ciudad}</p>
 <h2>Perfil profesional</h2>${d.sobreMi.flatMap((s) => s[1]).map((t) => `<p>${t}</p>`).join('')}
-<h2>Experiencia profesional</h2>${d.experiencia.map((e) => `<h3>${e.cargo}, ${e.empresa}</h3><p class="g">${e.fechas}</p><ul>${e.tareas.map((t) => `<li>${t}</li>`).join('')}</ul>`).join('')}
+<h2>Experiencia profesional</h2>${d.experiencia.map((e) => `<h3>${e.cargo}</h3><p class="g">${e.fechas}</p><ul>${e.tareas.map((t) => `<li>${t}</li>`).join('')}</ul>`).join('')}
 <h2>Proyectos en producción</h2><ul><li>${d.soluwallet.nombre}: <a href="${d.soluwallet.enlace}">${d.soluwallet.enlace}</a></li>${d.portales.map(([t, e, u]) => `<li>${t}, ${e}: <a href="${u}">${u}</a></li>`).join('')}</ul>
 <h2>Competencias</h2>${grupos.map(([g, hs]) => `<p><b>${g}:</b> ${hs.map((h) => h[0]).join(', ')}</p>`).join('')}<p><b>Arquitectura:</b> ${d.arquitectura.join(', ')}</p>
 <h2>Formación académica</h2>${d.formacion.map((f) => `<h3>${f.titulo}</h3><p>${f.detalle}</p><p class="g">${f.lugar}, ${f.fechas}</p>`).join('')}

@@ -9,6 +9,14 @@ const INICIO = 2016
 const FIN = Math.ceil(AHORA)
 const pos = (v) => ((v - INICIO) / (FIN - INICIO)) * 100
 const marcas = Array.from({ length: Math.ceil((FIN - INICIO) / 2) }, (_, i) => INICIO + i * 2)
+// Cada puesto se identifica por sus años.
+const anios = (e) => `${e.inicio[0]} – ${e.fin ? e.fin[0] : 'Actualidad'}`
+const duracion = ({ inicio, fin }) => {
+  const [a, m] = fin ?? [hoy.getFullYear(), hoy.getMonth() + 1]
+  const total = (a - inicio[0]) * 12 + m - inicio[1] + 1
+  const partes = [[Math.floor(total / 12), 'año', 'años'], [total % 12, 'mes', 'meses']]
+  return partes.filter(([n]) => n).map(([n, uno, varios]) => `${n} ${n === 1 ? uno : varios}`).join(' y ')
+}
 
 export default function Recorrido() {
   const pista = useRef(null)
@@ -23,8 +31,8 @@ export default function Recorrido() {
               const ini = pos(aAnios(e.inicio))
               const fin = pos(e.fin ? aAnios(e.fin) + 1 / 12 : AHORA)
               return (
-                <div className="fila" key={e.empresa}>
-                  <span>{e.empresa}</span>
+                <div className="fila" key={e.fechas}>
+                  <span>{anios(e)}</span>
                   <div className="riel"><i style={{ left: `${ini}%`, width: `${fin - ini}%` }} /></div>
                 </div>
               )
@@ -36,10 +44,10 @@ export default function Recorrido() {
       </div>
       <div className="carrusel" ref={pista} tabIndex="0" role="group" aria-label="Puestos de trabajo">
         {experiencia.map((e, i) => (
-          <article className={`puesto tono${i % 4}`} key={e.empresa}>
-            <h3>{e.cargo} en {e.empresa}</h3>
+          <article className={`puesto tono${i % 4}`} key={e.fechas}>
+            <h3>{e.cargo}</h3>
             <ul>{e.tareas.map((t) => <li key={t}>{t}</li>)}</ul>
-            <p>{e.fechas}</p>
+            <p>{e.fechas} · {duracion(e)}</p>
           </article>
         ))}
       </div>
