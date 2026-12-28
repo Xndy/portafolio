@@ -1,0 +1,4 @@
+node_modules
+dist
+# Contiene cédula y teléfonos de terceros: no publicar
+cv
