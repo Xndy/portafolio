@@ -77,8 +77,10 @@ export const portales = [
   ['Portal de clientes', 'EMOV EP', 'https://webcliente.emov.gob.ec:8444/'],
   ['Registro de la Propiedad en línea', 'gadbasenlinea.gob.ec', 'https://gadbasenlinea.gob.ec/registro-propiedad/'],
   ['Ventanilla Digital', 'GAD Ibarra', 'https://ventanilladigital.ibarra.gob.ec/'],
+  ['Trámites y servicios en línea', 'Registro de la Propiedad de Ibarra', 'https://enlinea.rpi.gob.ec/'],
   ['Trámites en línea', 'Registro de la Propiedad de Machala', 'https://tramite.rpmachala.gob.ec/'],
   ['Ventanilla en línea', 'GAD Municipal de Latacunga', 'https://lataenlinea.latacunga.gob.ec/'],
+  ['Quiz LOPDP', 'Preguntas sobre la Ley de Protección de Datos Personales del Ecuador', 'https://quiz-lopdp.onrender.com/'],
 ]
 export const turismo = {
   nombre: 'Turismo 180',
