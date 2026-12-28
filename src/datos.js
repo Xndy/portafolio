@@ -32,9 +32,10 @@ export const idiomas = [['Español', 'Nativo'], ['Inglés', 'Técnico']]
 export const herramientas = [
   ['Java', 'Backend', 'java'], ['Spring', 'Backend', 'spring'], ['Hibernate', 'Backend', 'hibernate'],
   ['PrimeFaces', 'Web', 'primefaces'], ['React', 'Web', 'react'], ['Electron', 'Escritorio', 'electron'],
-  ['Flutter', 'Móvil', 'flutter'], ['PostgreSQL', 'Datos', 'postgresql'], ['Redis', 'Datos', 'redis'],
+  ['Flutter', 'Móvil', 'flutter'], ['PostgreSQL', 'Datos', 'postgresql'], ['SQL Server', 'Datos', 'sqlserver'],
+  ['Oracle DB', 'Datos', 'oracle'], ['Redis', 'Datos', 'redis'],
   ['Docker', 'DevOps', 'docker'], ['Jenkins', 'DevOps', 'jenkins'], ['Nginx', 'DevOps', 'nginx'],
-  ['Apache', 'DevOps', 'apache'], ['Linux', 'DevOps', 'linux'], ['Git', 'DevOps', 'git'],
+  ['Apache', 'DevOps', 'apache'], ['Linux', 'DevOps', 'linux'], ['Rocky Linux', 'DevOps', 'rocky'], ['Git', 'DevOps', 'git'],
   ['Metabase', 'BI', 'metabase'], ['Power BI', 'BI', ''], ['JasperReports', 'Reportes', ''],
 ]
 export const arquitectura = ['Microservicios', 'APIs REST', 'Patrones de diseño', 'BPM', 'Web Services']
