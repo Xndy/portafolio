@@ -39,6 +39,18 @@ export const herramientas = [
 ]
 export const arquitectura = ['Microservicios', 'APIs REST', 'Patrones de diseño', 'BPM', 'Web Services']
 
+// Resumen de actividades para la web; el detalle por puesto (experiencia.tareas) solo sale en el CV.
+export const actividades = [
+  ['Liderazgo de equipos', 'Asigno y superviso tareas y capacito a nuevos integrantes.'],
+  ['Arquitectura de software', 'Diseño la arquitectura de sistemas empresariales y defino estándares y buenas prácticas de desarrollo.'],
+  ['Aplicaciones móviles', 'Desarrollo aplicaciones como Soluwallet y Turismo 180, y publico apps hechas con Flutter en Play Store y App Store.'],
+  ['Sistemas web y empresariales', 'Desarrollo plataformas con React y PrimeFaces, y aplicaciones empresariales con Java y Spring.'],
+  ['Integraciones', 'Conecto soluciones ERP mediante Web Services y flujos BPM.'],
+  ['Servidores y despliegue', 'Configuro servidores y administro ambientes de desarrollo y producción con Docker, Jenkins, Nginx y Linux.'],
+  ['Bases de datos', 'Participo en el modelado de bases de datos PostgreSQL y la optimización de consultas.'],
+  ['Mantenimiento y soporte', 'He dado mantenimiento a sistemas internos y soporte técnico a usuarios.'],
+]
+
 // inicio y fin en [año, mes]; fin: null = actualidad
 export const experiencia = [
   { cargo: 'Desarrollador Senior', fechas: 'Enero 2026 – Actualidad', inicio: [2026, 1], fin: null,

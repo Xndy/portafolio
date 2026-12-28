@@ -1,6 +1,4 @@
-import { useRef } from 'react'
-import { experiencia } from '../datos.js'
-import { Icono } from './Iconos.jsx'
+import { actividades, experiencia } from '../datos.js'
 
 const aAnios = ([a, m]) => a + (m - 1) / 12
 const hoy = new Date()
@@ -11,16 +9,8 @@ const pos = (v) => ((v - INICIO) / (FIN - INICIO)) * 100
 const marcas = Array.from({ length: Math.ceil((FIN - INICIO) / 2) }, (_, i) => INICIO + i * 2)
 // Cada puesto se identifica por sus años.
 const anios = (e) => `${e.inicio[0]} – ${e.fin ? e.fin[0] : 'Actualidad'}`
-const duracion = ({ inicio, fin }) => {
-  const [a, m] = fin ?? [hoy.getFullYear(), hoy.getMonth() + 1]
-  const total = (a - inicio[0]) * 12 + m - inicio[1] + 1
-  const partes = [[Math.floor(total / 12), 'año', 'años'], [total % 12, 'mes', 'meses']]
-  return partes.filter(([n]) => n).map(([n, uno, varios]) => `${n} ${n === 1 ? uno : varios}`).join(' y ')
-}
 
 export default function Recorrido() {
-  const pista = useRef(null)
-  const mover = (d) => pista.current.scrollBy({ left: d * pista.current.firstChild.offsetWidth, behavior: 'smooth' })
   return (
     <section id="experiencia" className="seccion">
       <div className="ancho">
@@ -41,19 +31,9 @@ export default function Recorrido() {
           </div>
           <p className="panel-titulo">Más de 8 años de desarrollo</p>
         </div>
-      </div>
-      <div className="carrusel" ref={pista} tabIndex="0" role="group" aria-label="Puestos de trabajo">
-        {experiencia.map((e, i) => (
-          <article className={`puesto tono${i % 4}`} key={e.fechas}>
-            <h3>{e.cargo}</h3>
-            <ul>{e.tareas.map((t) => <li key={t}>{t}</li>)}</ul>
-            <p>{e.fechas} · {duracion(e)}</p>
-          </article>
-        ))}
-      </div>
-      <div className="ancho flechas">
-        <button type="button" onClick={() => mover(-1)} aria-label="Puesto anterior"><Icono n="izquierda" /></button>
-        <button type="button" onClick={() => mover(1)} aria-label="Puesto siguiente"><Icono n="derecha" /></button>
+        <ul className="actividades">
+          {actividades.map(([t, d]) => <li key={t}><h3>{t}</h3><p>{d}</p></li>)}
+        </ul>
       </div>
     </section>
   )
