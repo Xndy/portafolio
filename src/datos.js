@@ -39,19 +39,19 @@ export const herramientas = [
 ]
 export const arquitectura = ['Microservicios', 'APIs REST', 'Patrones de diseño', 'BPM', 'Web Services']
 
-// Sale en la web y en el CV. inicio y fin en [año, mes]; fin: null = actualidad
+// Sale en la web (rol) y en el CV (cargo). inicio y fin en [año, mes]; fin: null = actualidad
 export const experiencia = [
-  { cargo: 'Desarrollador Senior', fechas: 'Enero 2026 – Actualidad', inicio: [2026, 1], fin: null,
+  { rol: 'Especialista en Apps Móviles y Despliegue', cargo: 'Desarrollador Senior', fechas: 'Enero 2026 – Actualidad', inicio: [2026, 1], fin: null,
     tareas: ['Desarrollo aplicaciones móviles como Soluwallet y Turismo 180.', 'Configuro servidores para el despliegue de las aplicaciones.'] },
-  { cargo: 'Desarrollador de Software', fechas: 'Junio 2018 – Actualidad', inicio: [2018, 6], fin: null,
+  { rol: 'Líder Técnico y Arquitecto de Software', cargo: 'Desarrollador de Software', fechas: 'Junio 2018 – Actualidad', inicio: [2018, 6], fin: null,
     tareas: ['Lidero el equipo de desarrollo, asignando y supervisando tareas y capacitando a nuevos integrantes.',
       'Diseño la arquitectura de sistemas empresariales y defino estándares y buenas prácticas de desarrollo.',
       'Desarrollo aplicaciones móviles con Flutter (Play Store y App Store) y plataformas web con React y PrimeFaces.',
       'Implemento integraciones vía Web Services y flujos BPM para soluciones ERP.',
       'Administro ambientes de desarrollo y producción con Docker, Jenkins, Nginx y Linux.'] },
-  { cargo: 'Desarrollador de Software', fechas: 'Abril 2017 – Mayo 2018', inicio: [2017, 4], fin: [2018, 5],
+  { rol: 'Programador Backend Java', cargo: 'Desarrollador de Software', fechas: 'Abril 2017 – Mayo 2018', inicio: [2017, 4], fin: [2018, 5],
     tareas: ['Desarrollé y mantuve aplicaciones empresariales con Java y Spring Framework.', 'Participé en el modelado de bases de datos PostgreSQL y la optimización de consultas.'] },
-  { cargo: 'Asistente y Desarrollador de Sistemas', fechas: 'Septiembre 2016 – Enero 2017', inicio: [2016, 9], fin: [2017, 1],
+  { rol: 'Asistente de Sistemas y Soporte TI', cargo: 'Asistente y Desarrollador de Sistemas', fechas: 'Septiembre 2016 – Enero 2017', inicio: [2016, 9], fin: [2017, 1],
     tareas: ['Apoyé el desarrollo y mantenimiento de sistemas internos y el soporte técnico a usuarios.'] },
 ]
 
