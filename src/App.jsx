@@ -2,7 +2,7 @@ import { useLayoutEffect, useState } from 'react'
 import Contacto from './componentes/Contacto.jsx'
 import Recorrido from './componentes/Recorrido.jsx'
 import { Avatar, Paisaje, Pase } from './componentes/Dibujos.jsx'
-import { Icono, Logo } from './componentes/Iconos.jsx'
+import { Icono, IconoSitio, Logo } from './componentes/Iconos.jsx'
 import { arquitectura, formacion, herramientas, idiomas, persona, portales, sobreMi, soluwallet, turismo } from './datos.js'
 
 const enlaces = [['sobre-mi', 'Sobre mí'], ['competencias', 'Competencias'], ['experiencia', 'Experiencia'], ['proyectos', 'Proyectos'], ['contacto', 'Contacto']]
@@ -89,6 +89,7 @@ export default function App() {
             <h2><span>Mis</span> proyectos</h2>
             <div className="destacado">
               <div>
+                <IconoSitio id="soluwallet" nombre={soluwallet.nombre} />
                 <h3>{soluwallet.nombre}</h3>
                 <p>{soluwallet.texto}</p>
                 <a className="boton" href={soluwallet.enlace} target="_blank" rel="noreferrer">Visitar Soluwallet <Icono n="externo" /></a>
@@ -96,8 +97,8 @@ export default function App() {
               <Pase />
             </div>
             <ul className="portales">
-              {portales.map(([t, e, url]) => (
-                <li key={url}><a href={url} target="_blank" rel="noreferrer"><h3>{t}</h3><p>{e}</p><span>Visitar <Icono n="externo" /></span></a></li>
+              {portales.map(([t, e, url, icono]) => (
+                <li key={url}><a href={url} target="_blank" rel="noreferrer"><IconoSitio id={icono} nombre={t} /><h3>{t}</h3><p>{e}</p><span>Visitar <Icono n="externo" /></span></a></li>
               ))}
             </ul>
           </div>

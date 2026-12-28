@@ -39,19 +39,19 @@ export const herramientas = [
 ]
 export const arquitectura = ['Microservicios', 'APIs REST', 'Patrones de diseño', 'BPM', 'Web Services']
 
-// Sale en la web (rol) y en el CV (cargo). inicio y fin en [año, mes]; fin: null = actualidad
+// Sale en la web y en el CV. inicio y fin en [año, mes]; fin: null = actualidad
 export const experiencia = [
-  { rol: 'Especialista en Apps Móviles y Despliegue', cargo: 'Desarrollador Senior', fechas: 'Enero 2026 – Actualidad', inicio: [2026, 1], fin: null,
+  { cargo: 'Especialista en Apps Móviles y Despliegue', fechas: 'Enero 2026 – Actualidad', inicio: [2026, 1], fin: null,
     tareas: ['Desarrollo aplicaciones móviles como Soluwallet y Turismo 180.', 'Configuro servidores para el despliegue de las aplicaciones.'] },
-  { rol: 'Líder Técnico y Arquitecto de Software', cargo: 'Desarrollador de Software', fechas: 'Junio 2018 – Actualidad', inicio: [2018, 6], fin: null,
+  { cargo: 'Líder Técnico y Arquitecto de Software', fechas: 'Junio 2018 – Actualidad', inicio: [2018, 6], fin: null,
     tareas: ['Lidero el equipo de desarrollo, asignando y supervisando tareas y capacitando a nuevos integrantes.',
       'Diseño la arquitectura de sistemas empresariales y defino estándares y buenas prácticas de desarrollo.',
       'Desarrollo aplicaciones móviles con Flutter (Play Store y App Store) y plataformas web con React y PrimeFaces.',
       'Implemento integraciones vía Web Services y flujos BPM para soluciones ERP.',
       'Administro ambientes de desarrollo y producción con Docker, Jenkins, Nginx y Linux.'] },
-  { rol: 'Programador Backend Java', cargo: 'Desarrollador de Software', fechas: 'Abril 2017 – Mayo 2018', inicio: [2017, 4], fin: [2018, 5],
+  { cargo: 'Programador Backend Java', fechas: 'Abril 2017 – Mayo 2018', inicio: [2017, 4], fin: [2018, 5],
     tareas: ['Desarrollé y mantuve aplicaciones empresariales con Java y Spring Framework.', 'Participé en el modelado de bases de datos PostgreSQL y la optimización de consultas.'] },
-  { rol: 'Asistente de Sistemas y Soporte TI', cargo: 'Asistente y Desarrollador de Sistemas', fechas: 'Septiembre 2016 – Enero 2017', inicio: [2016, 9], fin: [2017, 1],
+  { cargo: 'Asistente de Sistemas y Soporte TI', fechas: 'Septiembre 2016 – Enero 2017', inicio: [2016, 9], fin: [2017, 1],
     tareas: ['Apoyé el desarrollo y mantenimiento de sistemas internos y el soporte técnico a usuarios.'] },
 ]
 
@@ -60,14 +60,15 @@ export const soluwallet = {
   texto: 'Pases digitales para negocios: tarjetas de regalo, lealtad, cupones y entradas que se guardan en Google Wallet y Apple Wallet.',
   enlace: 'https://soluwallet.com/',
 }
+// [nombre, entidad, enlace, icono en public/iconos]; sin icono salen las iniciales
 export const portales = [
-  ['Ventanilla en línea', 'GAD Municipal de Daule', 'https://enlinea.daule.gob.ec/'],
-  ['Portal de clientes', 'EMOV EP', 'https://webcliente.emov.gob.ec:8444/'],
-  ['Registro de la Propiedad en línea', 'gadbasenlinea.gob.ec', 'https://gadbasenlinea.gob.ec/registro-propiedad/'],
-  ['Ventanilla Digital', 'GAD Ibarra', 'https://ventanilladigital.ibarra.gob.ec/'],
-  ['Trámites y servicios en línea', 'Registro de la Propiedad de Ibarra', 'https://enlinea.rpi.gob.ec/'],
-  ['Trámites en línea', 'Registro de la Propiedad de Machala', 'https://tramite.rpmachala.gob.ec/'],
-  ['Ventanilla en línea', 'GAD Municipal de Latacunga', 'https://lataenlinea.latacunga.gob.ec/'],
+  ['Plataforma de gestión de trámites digitales', 'GAD Municipal de Daule', 'https://enlinea.daule.gob.ec/', 'daule'],
+  ['Portal de clientes', 'EMOV EP', 'https://webcliente.emov.gob.ec:8444/', 'emov'],
+  ['Registro de la Propiedad en línea', 'gadbasenlinea.gob.ec', 'https://gadbasenlinea.gob.ec/', 'banos'],
+  ['Plataforma de gestión de trámites digitales', 'GAD Ibarra', 'https://ventanilladigital.ibarra.gob.ec/', 'ibarra'],
+  ['Trámites y servicios en línea', 'Registro de la Propiedad de Ibarra', 'https://enlinea.rpi.gob.ec/', 'rpi'],
+  ['Trámites en línea', 'Registro de la Propiedad de Machala', 'https://tramite.rpmachala.gob.ec/', 'machala'],
+  ['Plataforma de gestión de trámites digitales', 'GAD Municipal de Latacunga', 'https://lataenlinea.latacunga.gob.ec/', 'latacunga'],
   ['Quiz LOPDP', 'Preguntas sobre la Ley de Protección de Datos Personales del Ecuador', 'https://quiz-lopdp.onrender.com/'],
 ]
 export const turismo = {

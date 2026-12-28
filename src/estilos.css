@@ -103,6 +103,8 @@ nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
 .portales li:nth-child(3n + 1) { --luz: #5559b5; }
 .portales li:nth-child(3n + 2) { --luz: #8c4f91; }
 .portales li:nth-child(3n) { --luz: #a8683a; }
+.sitio { display: grid; place-items: center; width: 60px; height: 60px; margin-bottom: 20px; border-radius: 14px; background: #fff; color: #101014; font-size: 20px; font-weight: 800; }
+.sitio img { width: 44px; height: 44px; object-fit: contain; }
 .portales h3 { font-size: 24px; }
 .portales p { margin-top: 10px; color: #dcdce4; }
 .portales span { margin-top: auto; padding-top: 24px; display: flex; align-items: center; justify-content: space-between; font-weight: 700; }

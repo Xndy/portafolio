@@ -21,11 +21,11 @@ export default function Recorrido() {
           <Fragment key={e.fechas}>
             <button type="button" className="puesto" aria-expanded={i === activo} aria-controls={`puesto-${i}`} onClick={() => setActivo(i)}>
               <span className="anio" aria-hidden="true">{e.inicio[0]}</span>
-              <span><b>{e.rol}</b><small>{e.fechas}</small></span>
+              <span><b>{e.cargo}</b><small>{e.fechas}</small></span>
             </button>
             <article id={`puesto-${i}`} className={i === activo ? 'detalle visible' : 'detalle'}>
               <div className="cabecera">
-                <h3>{e.rol}</h3>
+                <h3>{e.cargo}</h3>
                 {!e.fin && <span className="actual">Actual</span>}
                 <p>{e.fechas}</p>
                 <p className="duracion">{duracion(e)}</p>

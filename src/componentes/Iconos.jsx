@@ -21,3 +21,11 @@ export function Logo({ id, nombre }) {
   const [color, trazo] = logos[id]
   return <svg viewBox="0 0 24 24" aria-hidden="true"><path d={trazo} fill={color} /></svg>
 }
+
+export function IconoSitio({ id, nombre }) {
+  return (
+    <div className="sitio" aria-hidden="true">
+      {id ? <img src={`${import.meta.env.BASE_URL}iconos/${id}.png`} alt="" width="44" height="44" loading="lazy" /> : nombre.replace(/[^A-Z]/g, '').slice(0, 2)}
+    </div>
+  )
+}
